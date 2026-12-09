@@ -18,6 +18,13 @@ pipeline or its settings, not of the specimen.
 | `python/speckle_analysis.py` | Detects speckles and computes nearest-neighbour spacing and empty-window statistics to judge subset size. |
 | `python/fix_positions.py` | Post-processing: adds the ROI offset to the exported `xm*/ym*` position arrays so the grid is plotted at the correct image location. |
 
+## Results
+
+Distribution of the measured u-displacement at instant 3 with reference subset
+size 60. The true value is 4.0 mm; 92.1 % of the valid points hit it exactly.
+
+![Histogram of u-displacement, RSS 60](images/histogram_u_displacement.svg)
+
 ## Findings
 
 - Reference subset size 60 / search subset size 90 removed displacement
