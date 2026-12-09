@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" font-family="Arial, Helvetica, sans-serif">
+<rect width="800" height="440" fill="#ffffff"/>
+<text x="400" y="26" text-anchor="middle" font-size="17" fill="#111">Histogram of u-displacement, instant 3 (RSS = 60)</text>
+<rect x="80" y="40" width="680" height="320" fill="none" stroke="#333"/>
+<g stroke="#ddd"><line x1="80" y1="261.5" x2="760" y2="261.5"/><line x1="80" y1="163" x2="760" y2="163"/><line x1="80" y1="64.6" x2="760" y2="64.6"/></g>
+<g fill="#2f6aa8">
+<rect x="107.4" y="351" width="10" height="9"/>
+<rect x="220.7" y="351" width="10" height="9"/>
+<rect x="532.2" y="351" width="10" height="9"/>
+<rect x="722.4" y="49.8" width="10" height="310.2"/>
+</g>
+<g font-size="12" fill="#222" text-anchor="middle">
+<text x="161" y="378">3.3</text><text x="323" y="378">3.5</text><text x="485" y="378">3.7</text><text x="647" y="378">3.9</text>
+<text x="420" y="402" font-size="13">u-displacement [mm]</text>
+</g>
+<g font-size="12" fill="#222" text-anchor="end">
+<text x="72" y="364">0</text><text x="72" y="265">400</text><text x="72" y="167">800</text><text x="72" y="69">1200</text>
+</g>
+<text transform="translate(24 200) rotate(-90)" text-anchor="middle" font-size="13" fill="#222">Number of points</text>
+<rect x="96" y="52" width="230" height="58" rx="5" fill="#fff" stroke="#333"/>
+<g font-size="12" fill="#111"><text x="106" y="70">Valid points: 1368</text><text x="106" y="86">NaN (gaps): 747 (35.3 %)</text><text x="106" y="102">Unique values: 4</text></g>
+<text x="715" y="44" text-anchor="end" font-size="12" fill="#111" dy="-0">&#160;</text>
+<text x="560" y="140" font-size="13" fill="#111">1260 points (92.1 %) at u = 4.000 mm</text>
+<text x="560" y="157" font-size="13" fill="#111">= true displacement</text>
+<line x1="690" y1="164" x2="724" y2="200" stroke="#111"/>
+</svg>
